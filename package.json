@@ -1,0 +1,14 @@
+{
+  "name": "classificador-de-nivel-de-heroi",
+  "version": "1.0.0",
+  "description": "Desafio DIO: Classificador de Nível de Herói",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
